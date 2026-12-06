@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worktree-brief"
+version = "0.1.0"
+description = "A read-only handoff report for all worktrees in a Git repository"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+worktree-brief = "worktree_brief:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["worktree_brief"]
